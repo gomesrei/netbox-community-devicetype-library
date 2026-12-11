@@ -13,19 +13,3 @@ comments: "BoardType: CR81EAGI1\r\nHardware Revision: 00\r\nManufacturer: Huawei
   \nManufacturing Date: 2025-06-23\r\nEquipment: Huawei NetEngine 8000 M8\r\nFunction:\
   \ 10-Port 10GE/GE LAN/WAN-SFP+\r\nMACsec Support: Yes"
 module_bay_types: []
----
-profile: null
-manufacturer: Huawei
-model: CR8DIPU480C1
-part_number: 03035JVA
-description: Huawei NetEngine 8000 - IPU-480 - CR81IPU480AGS
-weight: 2.3
-weight_unit: kg
-airflow: null
-cooling_method: null
-end_of_life: null
-attribute_data: null
-comments: "BoardType: CR81IPU480AGS\r\nHardware Revision: 00\r\nManufacturer: Huawei\r\
-  \nManufacturing Date: 2025-06-24\r\nEquipment: Huawei NetEngine 8000 M8\r\nModule:\
-  \ Integrated Network Processing Unit"
-module_bay_types: []
