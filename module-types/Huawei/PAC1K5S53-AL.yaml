@@ -1,0 +1,20 @@
+profile: null
+manufacturer: Huawei
+model: PAC1K5S53-AL
+part_number: '02131663'
+description: 1500 W AC Power Module for Huawei NetEngine 8000 M8 series
+weight: 0.5
+weight_unit: kg
+airflow: null
+cooling_method: null
+end_of_life: null
+attribute_data: null
+comments: '[Huawei PAC1K5S53-AL 1500W AC Power Module](https://support.huawei.com/enterprise/en/doc/EDOC1100382057/8455b71e/pac1k5s53-al-1500w-ac-power-module)'
+module_bay_types: []
+power-ports:
+- name: PWR{module}
+  type: iec-60320-c14
+  maximum_draw: 1500
+  allocated_draw: null
+  label: ''
+  description: ''
