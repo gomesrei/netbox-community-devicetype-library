@@ -1,0 +1,32 @@
+manufacturer: Huawei
+model: NE8000 M8 AC
+slug: huawei-ne8000-m8-ac
+u_height: 3
+is_full_depth: false
+airflow: left-to-right
+weight: 7.8
+weight_unit: kg
+comments: 'Referência: NetEngine 8000 M8 Universal Service Router Datasheet e esquema frontal AC fornecido.'
+module-bays:
+  - name: PIU 1
+    position: '1'
+  - name: PIC 2
+    position: '2'
+  - name: PIU 3
+    position: '3'
+  - name: PIC 4
+    position: '4'
+  - name: PIC 5
+    position: '5'
+  - name: PIC 6
+    position: '6'
+  - name: PIC 7
+    position: '7'
+  - name: PIC 8
+    position: '8'
+  - name: IPU 9
+    position: '9'
+  - name: IPU 10
+    position: '10'
+  - name: FAN 13
+    position: '13'
